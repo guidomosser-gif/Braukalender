@@ -1,0 +1,26 @@
+# Braukalender (Android)
+
+Android-App auf Basis der Excel-Tabelle `Braukalender_Mobil_2_Biersude.xlsx`.
+Kotlin + Jetpack Compose + Room. Beliebig viele Sude (Biere) möglich.
+
+## Funktionsumfang (Umsetzung der Excel-Tabelle)
+
+| Excel-Blatt „Braukalender" | App |
+|---|---|
+| Spalten „Sud 1 / Sud 2" | Dynamische Sud-Liste, beliebig viele Sude |
+| Biername, Brautag, Hauptgärung (Wo.), Korrektur Gärung (Tage), Reifung Zimmer (Wo.), Reifung Kühlschrank (Wo.), Stammwürze, Ziel-Brix, Aktuell-Brix | Bearbeitungsmaske pro Sud |
+| Meilensteine: Brautag, Ende Hauptgärung, ★ Abfülltag, ★ Kühlschrank, ★ Trinkbereit, Gesamtdauer | Automatisch berechnete Meilenstein-Karte + Kalender-Tab |
+| „Gärbottich-Check" | Entfällt auf Wunsch |
+| Blatt „Brix & Alkohol": SG-Formel, Restextrakt, Vergärungsgrad, Alkoholgehalt | Brix-Rechner pro Sud |
+| „3-Tage-Check vor Abfüllen" inkl. Stabilitäts-Status | Drei Messfelder + Status |
+| – (neu) | Bemerkungen pro Sud (z. B. Geschmack) |
+| – (neu) | Rezeptverwaltung pro Sud (Zutaten: Name, Menge, Einheit) |
+| – (neu) | Einkaufsliste: alle Zutaten aller Sude summiert, abhakbar, als Text teilbar |
+
+## Build
+
+Voraussetzung: Android Studio (oder Gradle 8.7 + JDK 17 + Android SDK 34).
+
+    cd braukalender-app
+    gradle wrapper        # einmalig: generiert gradlew + gradle-wrapper.jar
+    ./gradlew assembleDebug
